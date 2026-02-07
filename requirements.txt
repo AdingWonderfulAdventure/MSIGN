@@ -1,0 +1,46 @@
+# MSIGN Dependencies
+# Python 3.9 recommended
+# CUDA 11.3 required for GPU support
+
+# Deep Learning Framework
+torch==1.12.1
+torchvision==0.13.1
+torchaudio==0.12.1
+
+# Graph Neural Network
+dgl==0.9.1
+dgllife==0.3.0
+networkx==3.2.1
+
+# Scientific Computing
+numpy==1.26.0
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==0.24.2
+
+# Chemistry & Molecular Processing
+rdkit==2024.9.1
+openbabel==3.1.1
+pymol-open-source==3.0.0
+
+# Visualization & Plotting
+matplotlib==3.9.4
+seaborn==0.13.2
+pillow==11.1.0
+
+# Utilities
+tqdm==4.67.1
+joblib==1.4.2
+psutil==5.9.0
+
+# Hyperparameter Optimization
+hyperopt==0.2.7
+
+# Data Processing
+pickle5
+multiprocess==0.70.14
+
+# Other Dependencies
+requests==2.32.3
+toml==0.10.2
+packaging==24.2
